@@ -97,6 +97,20 @@ A desktop app that detects license plates in photos and videos with YOLO and hid
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Sokutsu（即通）](https://github.com/hamadareo/sokutsu)**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
+![Local LLM](https://img.shields.io/badge/Local_LLM-6E56CF?style=flat-square)
+
+対面の多言語リアルタイム通訳 + 会議メモの Mac アプリ。音声認識・翻訳・読み上げをすべて手元の Mac で動かせる（日本語・英語・中国語・韓国語、MIT ライセンス）  
+A face-to-face multilingual real-time interpreter and meeting-notes app for Mac. Speech recognition, translation and speech synthesis can all run locally (ja / en / zh / ko, MIT license)
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 #### ロボット・ドローン / Robots & Drones
