@@ -140,6 +140,20 @@ Autonomous line-following flight for the DJI Tello, with course learning and a w
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[stackchan-elementary-education](https://github.com/hamadareo/stackchan-elementary-education)**  
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+
+小学生向けの教育用 StackChan。ネットにつながない教室で、USB だけで動き、先生が管理アプリから 6 つの遊びを選べる  
+StackChan robots for elementary-school lessons: USB-only (no Internet), with six games the teacher controls from an admin app
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 #### 映像・音 / Visual & Audio
