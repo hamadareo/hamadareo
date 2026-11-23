@@ -1,6 +1,8 @@
 ## 濱田 怜央 / Reo Hamada
 
-![湘南工科大学](https://img.shields.io/badge/湘南工科大学-情報工学専攻_2年-0A4D8C?style=flat-square)
+**湘南工科大学 情報学部 2年生 / 2nd-year undergraduate, Shonan Institute of Technology**
+
+![湘南工科大学](https://img.shields.io/badge/湘南工科大学-情報学部_2年生-0A4D8C?style=flat-square)
 ![酒造研究室](https://img.shields.io/badge/酒造研究室-AI_%2F_IoT-2E7D32?style=flat-square)
 [![Mail](https://img.shields.io/badge/Mail-25b2067%40sit.shonan--it.ac.jp-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:25b2067@sit.shonan-it.ac.jp)
 
