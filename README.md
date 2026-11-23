@@ -191,9 +191,12 @@ A retro car-audio style VFD spectrum analyzer for the browser and macOS
   ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
   ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
   ![ローカル LLM (LM Studio)](https://img.shields.io/badge/ローカル_LLM-LM_Studio-6E56CF?style=flat-square)
+  ![llama.cpp](https://img.shields.io/badge/llama.cpp-6E56CF?style=flat-square)
+  ![VOICEVOX](https://img.shields.io/badge/VOICEVOX-1F9E8E?style=flat-square)
 - **Web・アプリ / Web & Apps**  
   ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
   ![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
+  ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
   ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
   ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
   ![Chrome 拡張](https://img.shields.io/badge/Chrome_拡張-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
@@ -202,6 +205,8 @@ A retro car-audio style VFD spectrum analyzer for the browser and macOS
 - **ハードウェア / Hardware**  
   ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
   ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+  ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+  ![StackChan](https://img.shields.io/badge/StackChan-555555?style=flat-square)
   ![TWELITE](https://img.shields.io/badge/TWELITE-555555?style=flat-square)
   ![DJI Tello](https://img.shields.io/badge/DJI_Tello-000000?style=flat-square&logo=dji&logoColor=white)
 
