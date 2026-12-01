@@ -10,6 +10,13 @@
 > 湘南工科大学情報学部情報学科2年在学中．ロボティクス，組込みシステム，画像認識，対話システムなどの研究開発に取り組む．2026年に開催された対話システムライブコンペティション8（DSLC8）では，チームShonanGreenAppleの主たる開発エンジニアとしてシステムの設計・実装を担当．  
 > Second-year student in the Department of Information Science, Shonan Institute of Technology, working on research and development in robotics, embedded systems, computer vision, and dialogue systems. At the Dialogue System Live Competition 8 (DSLC8) in 2026, served as the lead development engineer for team ShonanGreenApple, responsible for system design and implementation.
 
+### 研究発表 / Publications
+
+- **濱田 怜央，酒造 正樹：ローカルVLMを用いた協働インタラクション動画からのポジティブ・フィードバック生成，人工知能学会 言語・音声理解と対話処理研究会（SLUD）第108回研究会（第17回対話システムシンポジウム），ポスター No.37，2026年11月**  
+  Reo Hamada, Masaki Shuzo: Positive Feedback Generation from Collaborative Interaction Videos Using Local Vision-Language Models, JSAI SIG-SLUD-108 (17th Dialogue System Symposium), Poster No.37, Nov. 2026  
+  グループワーク（4人のペーパータワー課題）を2つの視点で撮った動画から、参加者一人ひとりへの根拠つきのポジティブ・フィードバックを、映像をクラウドに送らずローカル VLM だけで生成する。6種類の VLM と3種類の視覚入力の条件を比べ、432回中429回（99.3%）で文を生成できた。人物の特定と根拠の確かめ方が今後の課題。アプリは [NiceMill](https://github.com/hamadareo/NiceMill) として公開  
+  Per-person, evidence-based positive feedback from two-view videos of a four-person paper-tower task, using only locally run VLMs so that no video leaves the lab. Six VLMs and three visual-input conditions were compared; feedback was generated in 429 of 432 trials (99.3%), with person identification and evidence checking as the open issues. The app is public as [NiceMill](https://github.com/hamadareo/NiceMill)
+
 ### 関心のある分野 / Interests
 
 - ロボットとの共生社会をめざした AI / IoT 技術（研究室テーマ）  
@@ -28,6 +35,8 @@
   Participated in Dialogue System Live Competition 8 (DSLC8) as the lead development engineer for team ShonanGreenApple, and passed the first preliminary round
 - ビジョン技術の実利用ワークショップ（ViEW2026）参加  
   Participated in Vision Engineering Workshop (ViEW2026)
+- 人工知能学会 SLUD 第108回研究会（第17回対話システムシンポジウム）でポスター発表（上の研究発表）  
+  Poster presentation at JSAI SIG-SLUD-108 (17th Dialogue System Symposium), listed under Publications
 
 ### 記事 / Articles
 
@@ -52,9 +61,9 @@ These repositories are private while the research and competitions are in progre
 - **ViEW — CG によるボウフラ検出用の合成データセット**  
   Blender で、ハマダラカの幼虫（ボウフラ）が入った水面の画像と正解枠を自動で作る（1,000 枚・10,000 匹）。YOLO と Google Cloud AutoML の形式で出力  
   Generating synthetic images of *Anopheles* larvae in water with Blender, with automatic bounding boxes (1,000 images, 10,000 larvae) in YOLO and Google Cloud AutoML formats
-- **ローカル VLM による協働インタラクション動画からのポジティブ・フィードバック（PFB）生成**（発表予定）  
+- **ローカル VLM による協働インタラクション動画からのポジティブ・フィードバック（PFB）生成**（SLUD 第108回研究会で発表、研究を継続中）  
   グループワークの動画から、参加者一人ひとりの行動と貢献を読み取り、根拠つきのポジティブ・フィードバックを生成する。映像を外部のクラウドに送らず、研究室の GPU サーバーで動くローカル VLM（6 種類）で比較している。アプリは [NiceMill](https://github.com/hamadareo/NiceMill) として公開  
-  Positive Feedback Generation from Collaborative Interaction Videos Using Local Vision-Language Models (to be presented): generating evidence-based positive feedback for each participant in group work, comparing six locally run VLMs so that no video leaves the lab. The app is public as [NiceMill](https://github.com/hamadareo/NiceMill)
+  Positive Feedback Generation from Collaborative Interaction Videos Using Local Vision-Language Models (presented at JSAI SIG-SLUD-108; ongoing): generating evidence-based positive feedback for each participant in group work, comparing six locally run VLMs so that no video leaves the lab. The app is public as [NiceMill](https://github.com/hamadareo/NiceMill)
 
 ### 作ったもの / Projects
 
