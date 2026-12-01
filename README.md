@@ -31,12 +31,12 @@
 
 ### 活動 / Activities
 
+- 人工知能学会 言語・音声理解と対話処理研究会（SLUD）第108回研究会（第17回対話システムシンポジウム、2026年11月、早稲田大学）で、「ローカルVLMを用いた協働インタラクション動画からのポジティブ・フィードバック生成」をポスター発表（No.37）  
+  Presented the poster "Positive Feedback Generation from Collaborative Interaction Videos Using Local Vision-Language Models" (No.37) at JSAI SIG-SLUD-108, the 17th Dialogue System Symposium (Nov. 2026, Waseda University)
 - 対話システムライブコンペティション8（DSLC8）に、チーム ShonanGreenApple の主たる開発エンジニアとして参加し、一次予選を突破  
   Participated in Dialogue System Live Competition 8 (DSLC8) as the lead development engineer for team ShonanGreenApple, and passed the first preliminary round
 - ビジョン技術の実利用ワークショップ（ViEW2026）参加  
   Participated in Vision Engineering Workshop (ViEW2026)
-- 人工知能学会 SLUD 第108回研究会（第17回対話システムシンポジウム）でポスター発表（上の研究発表）  
-  Poster presentation at JSAI SIG-SLUD-108 (17th Dialogue System Symposium), listed under Publications
 
 ### 記事 / Articles
 
