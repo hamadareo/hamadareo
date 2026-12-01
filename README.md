@@ -12,29 +12,16 @@
 
 ### 研究発表 / Publications
 
-- **濱田 怜央，酒造 正樹：ローカルVLMを用いた協働インタラクション動画からのポジティブ・フィードバック生成，人工知能学会 言語・音声理解と対話処理研究会（SLUD）第108回研究会（第17回対話システムシンポジウム），ポスター No.37，2026年11月**  
-  Reo Hamada, Masaki Shuzo: Positive Feedback Generation from Collaborative Interaction Videos Using Local Vision-Language Models, JSAI SIG-SLUD-108 (17th Dialogue System Symposium), Poster No.37, Nov. 2026  
-  グループワーク（4人のペーパータワー課題）を2つの視点で撮った動画から、参加者一人ひとりへの根拠つきのポジティブ・フィードバックを、映像をクラウドに送らずローカル VLM だけで生成する。6種類の VLM と3種類の視覚入力の条件を比べ、432回中429回（99.3%）で文を生成できた。人物の特定と根拠の確かめ方が今後の課題。アプリは [NiceMill](https://github.com/hamadareo/NiceMill) として公開  
-  Per-person, evidence-based positive feedback from two-view videos of a four-person paper-tower task, using only locally run VLMs so that no video leaves the lab. Six VLMs and three visual-input conditions were compared; feedback was generated in 429 of 432 trials (99.3%), with person identification and evidence checking as the open issues. The app is public as [NiceMill](https://github.com/hamadareo/NiceMill)
+| 年 | 題目 / Title | 発表先 / Venue |
+|---|---|---|
+| 2026 | **ローカルVLMを用いた協働インタラクション動画からのポジティブ・フィードバック生成**<br>Positive Feedback Generation from Collaborative Interaction Videos Using Local VLMs<br>🧑‍🎓 筆頭 ・ アプリ: [NiceMill](https://github.com/hamadareo/NiceMill) | SLUD 第108回（ポスター No.37） |
+| 2026 | **LLM を用いた空間移動を伴う説得対話型ヒューマノイドロボット店長の開発**<br>LLM-Based Humanoid Robot Store Manager for Persuasive Dialogue Involving Spatial Navigation<br>🤝 共同筆頭（DSLC8 ShonanGreenApple） | SLUD 第108回 |
+| 2026 | **3D プリンタ製疑似蚊幼虫を用いた YOLO 物体検出モデルの構築**<br>YOLO Detection Model Trained with 3D-Printed Pseudo Mosquito Larvae<br>🧑‍🎓 筆頭 | ViEW2026 |
+| 2026 | **LSM に向けた UAV マルチスペクトル画像による微小・浅水域の検出可能条件に関する検討**<br>Detectable Conditions for Small, Shallow Water Bodies in UAV Multispectral Imagery<br>🤝 共同筆頭 | ViEW2026 |
+| 2027 | **Synthetic Image Dataset with Diverse Water-Surface Backgrounds for Tiny Object Detection in UAV Imagery**<br>1,000 images / 10,000 boxes of *Anopheles* larvae<br>🤝 共同筆頭 | ICCT-Pacific 2027 |
+| 2027 | **UWB-FallNet26: Temporal Fall Detection in Continuous UWB Radar Streams**<br>Event-level F1 = 0.857<br>🤝 共同筆頭 | ABC2027 (IJABC) |
 
-- **張田 信平，濱田 怜央，寺門 明香里，齋藤 健斗，李 新肖，酒造 正樹：LLM を用いた空間移動を伴う説得対話型ヒューマノイドロボット店長の開発，人工知能学会 言語・音声理解と対話処理研究会（SLUD）第108回研究会（第17回対話システムシンポジウム），2026年11月**  
-  Shinhei Harita, Reo Hamada, Akari Terakado, Kento Saito, Xinxiao Li, Masaki Shuzo: Development of an LLM-Based Humanoid Robot Store Manager for Persuasive Dialogue Involving Spatial Navigation, JSAI SIG-SLUD-108 (17th Dialogue System Symposium), Nov. 2026  
-  DSLC8 のチーム ShonanGreenApple の取り組み。MuJoCo 上の Unitree G1 で、LLM の音声対話と移動を組み合わせ、売り場の配置について上司役を説得する  
-  Team ShonanGreenApple's system for DSLC8: LLM spoken dialogue combined with navigation of a Unitree G1 in MuJoCo, persuading a supervisor about product placement
-
-- **濱田 怜央，張田 信平，櫻井 秀孝，長谷川 航大，益田 岳，酒造 正樹：3D プリンタ製疑似蚊幼虫を用いた YOLO 物体検出モデルの構築，ViEW2026 ビジョン技術の実利用ワークショップ，2026年**  
-  Reo Hamada, Shinhei Harita, Hidetaka Sakurai, Kota Hasegawa, Gaku Masuda, Masaki Shuzo: Building a YOLO Object Detection Model Using 3D-Printed Pseudo Mosquito Larvae, ViEW2026 (Vision Engineering Workshop), 2026 (in Japanese)
-
-- **張田 信平，濱田 怜央，長谷川 航大，櫻井 秀孝，李 新肖，益田 岳，酒造 正樹：LSM に向けた UAV マルチスペクトル画像による微小・浅水域の検出可能条件に関する検討，ViEW2026 ビジョン技術の実利用ワークショップ，2026年**  
-  Shinhei Harita, Reo Hamada, Kota Hasegawa, Hidetaka Sakurai, Xinxiao Li, Gaku Masuda, Masaki Shuzo: Detectable Conditions for Small, Shallow Water Bodies in UAV Multispectral Imagery toward Larval Source Management, ViEW2026, 2026 (in Japanese)
-
-- **Reo Hamada\*, Gaku Masuda\*, Masaki Shuzo: Construction of a Synthetic Image Dataset with Diverse Water-Surface Backgrounds for Tiny Object Detection in UAV Imagery, ICCT-Pacific 2027 (\*equal contribution)**  
-  100 種類の水面背景（3D 生成・AI 生成・実写）にハマダラカ幼虫の 3D モデルを配置した合成データセット（1,000 枚・10,000 バウンディングボックス）  
-  A synthetic dataset of 1,000 images and 10,000 bounding boxes of *Anopheles* larvae over 100 diverse water-surface backgrounds (procedural 3D, AI-generated, photographic)
-
-- **Gaku Masuda\*, Reo Hamada\*, Hidetaka Sakurai, Masaki Shuzo: UWB-FallNet26: Temporal Fall Detection in Continuous UWB Radar Streams, ABC2027 (IJABC: International Journal of Activity and Behavior Computing) (\*equal contribution)**  
-  3 台の UWB レーダー信号から転倒区間を検出する CNN + 時間畳み込み + 双方向 GRU。被験者分離の交差検証で、イベント単位 F1 = 0.857（tIoU 0.1 / 0.3 / 0.5 の平均）  
-  CNN + temporal convolution + bidirectional GRU on three UWB radars; mean event-level F1 of 0.857 over tIoU 0.1/0.3/0.5 with subject-disjoint cross-validation
+共著者・詳細は各論文を参照。 / See each paper for the full author list.
 
 ### 関心のある分野 / Interests
 
