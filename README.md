@@ -35,15 +35,6 @@
   Building tools with generative AI and local LLMs
 
 
-### 活動 / Activities
-
-- 人工知能学会 言語・音声理解と対話処理研究会（SLUD）第108回研究会（第17回対話システムシンポジウム、2026年11月、早稲田大学）で、「ローカルVLMを用いた協働インタラクション動画からのポジティブ・フィードバック生成」をポスター発表（No.37）  
-  Presented the poster "Positive Feedback Generation from Collaborative Interaction Videos Using Local Vision-Language Models" (No.37) at JSAI SIG-SLUD-108, the 17th Dialogue System Symposium (Nov. 2026, Waseda University)
-- 対話システムライブコンペティション8（DSLC8）に、チーム ShonanGreenApple の主たる開発エンジニアとして参加し、一次予選を突破  
-  Participated in Dialogue System Live Competition 8 (DSLC8) as the lead development engineer for team ShonanGreenApple, and passed the first preliminary round
-- ビジョン技術の実利用ワークショップ（ViEW2026）参加  
-  Participated in Vision Engineering Workshop (ViEW2026)
-
 ### 記事 / Articles
 
 作ったものの解説を [Zenn](https://zenn.dev/reohamada) に書いています。  
@@ -53,23 +44,18 @@ Write-ups of my projects on Zenn (in Japanese).
 - [ネットのない小学校の教室で、StackChanが先生の言うとおりに遊んでくれる仕組みを作った](https://zenn.dev/reohamada/articles/stackchan-elementary-education)（2026-11-23）
 - [向かい合って話すと、Macだけでその場で訳してくれる通訳アプリを作った](https://zenn.dev/reohamada/articles/sokutsu-mac-realtime-interpreter)（2026-11-16）
 
-### 取り組み中 / Current Work
+### 活動・取り組み中 / Activities & Current Work
 
-研究・コンペのため、リポジトリは非公開です。  
-These repositories are private while the research and competitions are in progress.
+| 状況 | 内容 / What |
+|---|---|
+| ✅ 参加 | **対話システムライブコンペティション8（DSLC8）**：チーム ShonanGreenApple の主たる開発エンジニア。一次予選を突破<br>Dialogue System Live Competition 8, lead development engineer, passed the first preliminary round |
+| ✅ 参加 | **ViEW2026**（ビジョン技術の実利用ワークショップ）<br>Vision Engineering Workshop 2026 |
+| 🔧 取り組み中 | **ABC2027 UWB-FallTrack**：カメラを使わない UWB レーダーで転倒区間を検出。転倒前に危険度を出す試作も（ローカル LLM）<br>Fall detection from UWB radar signals |
+| 🔧 取り組み中 | **ABC2027 TrackID3x3**：3x3 バスケの動画から、選手ごとの位置・チーム・背番号を推定<br>Player tracking and jersey identification in 3x3 basketball |
+| 🔧 取り組み中 | **ViEW：CG によるボウフラ検出用の合成データセット**（Blender、1,000 枚・10,000 匹）<br>Synthetic larvae dataset with Blender |
+| 🔧 取り組み中 | **ローカル VLM による PFB 生成**（SLUD 第108回で発表、研究は継続）。アプリは [NiceMill](https://github.com/hamadareo/NiceMill) として公開<br>Positive feedback generation with local VLMs |
 
-- **ABC2027 Challenge — UWB レーダーによる転倒検出**  
-  カメラを使わない UWB レーダーの信号から、転倒した区間を見つける。転倒する前にその日の危険度を出す試作システム（ローカル LLM が記録をまとめる）も作っている  
-  Fall detection from camera-free UWB radar signals, plus a prototype that estimates the day's fall risk before a fall happens, using a local LLM
-- **ABC2027 TrackID3x3 Challenge — 3x3 バスケットボールの選手追跡と識別**  
-  試合動画から、選手ごとのコート上の位置・チーム・背番号を推定する（YOLO で検出 → コート座標へ変換 → 追跡 → 背番号の分類と OCR → 整数計画法で ID を割り当て）  
-  Estimating each player's court position, team, and jersey number from match video (YOLO detection, court projection, tracking, jersey classification and OCR, and ID assignment with integer programming)
-- **ViEW — CG によるボウフラ検出用の合成データセット**  
-  Blender で、ハマダラカの幼虫（ボウフラ）が入った水面の画像と正解枠を自動で作る（1,000 枚・10,000 匹）。YOLO と Google Cloud AutoML の形式で出力  
-  Generating synthetic images of *Anopheles* larvae in water with Blender, with automatic bounding boxes (1,000 images, 10,000 larvae) in YOLO and Google Cloud AutoML formats
-- **ローカル VLM による協働インタラクション動画からのポジティブ・フィードバック（PFB）生成**（SLUD 第108回研究会で発表、研究を継続中）  
-  グループワークの動画から、参加者一人ひとりの行動と貢献を読み取り、根拠つきのポジティブ・フィードバックを生成する。映像を外部のクラウドに送らず、研究室の GPU サーバーで動くローカル VLM（6 種類）で比較している。アプリは [NiceMill](https://github.com/hamadareo/NiceMill) として公開  
-  Positive Feedback Generation from Collaborative Interaction Videos Using Local Vision-Language Models (presented at JSAI SIG-SLUD-108; ongoing): generating evidence-based positive feedback for each participant in group work, comparing six locally run VLMs so that no video leaves the lab. The app is public as [NiceMill](https://github.com/hamadareo/NiceMill)
+🔒 取り組み中の研究・コンペのリポジトリは、進行中のため非公開です。 / Repositories for ongoing work are private for now.
 
 ### 作ったもの / Projects
 
