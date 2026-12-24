@@ -19,7 +19,7 @@
 | 2026 | **3D プリンタ製疑似蚊幼虫を用いた YOLO 物体検出モデルの構築**<br>YOLO Detection Model Trained with 3D-Printed Pseudo Mosquito Larvae<br>🧑‍🎓 筆頭 | ViEW2026 |
 | 2026 | **LSM に向けた UAV マルチスペクトル画像による微小・浅水域の検出可能条件に関する検討**<br>Detectable Conditions for Small, Shallow Water Bodies in UAV Multispectral Imagery<br>🤝 共同筆頭 | ViEW2026 |
 | 準備中 | **UAV 画像の微小物体検出に向けた合成データセット**<br>A synthetic dataset for tiny object detection in UAV imagery | 投稿準備中 |
-| 準備中 | **UWB レーダーによる転倒検出**<br>Fall detection with UWB radar | 投稿準備中 |
+| 準備中 | **UWB レーダーによる転倒検出**<br>Fall detection with UWB radar<br>🤝 共同筆頭 | 投稿準備中 |
 
 共著者・詳細は各論文を参照。 / See each paper for the full author list.
 
