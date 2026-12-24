@@ -40,6 +40,9 @@
 作ったものの解説を [Zenn](https://zenn.dev/reohamada) に書いています。  
 Write-ups of my projects on Zenn (in Japanese).
 
+- [AIにテストデータを見せない。ローカルLLMの見張り番と金庫で「見ていない」を示す leak-guard](https://zenn.dev/reohamada/articles/leak-guard-ai-agent-test-data)（2026-12-21）
+- [1990〜2000年代のカーオーディオの「スペアナ」を、Mac と Windows で光らせる：VFD Spectrum 開発記](https://zenn.dev/reohamada/articles/vfd-spectrum-car-audio-analyzer)（2026-12-14）
+- [ヒューマノイドロボットの店長で部長を説得する：対話システムライブコンペ8（DSLC8）参戦記](https://zenn.dev/reohamada/articles/hamadareo-dslc8-sansenki-2026)（2026-12-10）
 - [試合の動画から一人ひとりの「よかった所」を文にする、ローカルVLMアプリ NiceMill](https://zenn.dev/reohamada/articles/nicemill-local-vlm-feedback)（2026-11-29）
 - [ネットのない小学校の教室で、StackChanが先生の言うとおりに遊んでくれる仕組みを作った](https://zenn.dev/reohamada/articles/stackchan-elementary-education)（2026-11-23）
 - [向かい合って話すと、Macだけでその場で訳してくれる通訳アプリを作った](https://zenn.dev/reohamada/articles/sokutsu-mac-realtime-interpreter)（2026-11-16）
@@ -48,11 +51,11 @@ Write-ups of my projects on Zenn (in Japanese).
 
 | 状況 | 内容 / What |
 |---|---|
-| ✅ 参加 | **対話システムライブコンペティション8（DSLC8）**：チーム ShonanGreenApple の主たる開発エンジニア。一次予選を突破<br>Dialogue System Live Competition 8, lead development engineer, passed the first preliminary round |
+| ✅ 参加 | **対話システムライブコンペティション8（DSLC8）**：チーム ShonanGreenApple の主たる開発エンジニア。一次予選を突破し、二次予選まで出場<br>Dialogue System Live Competition 8, lead development engineer, passed the first preliminary round and competed in the second |
 | ✅ 参加 | **ViEW2026**（ビジョン技術の実利用ワークショップ）<br>Vision Engineering Workshop 2026 |
 | 🔧 取り組み中 | **ABC2027 UWB-FallTrack**：カメラを使わない UWB レーダーで転倒区間を検出。あわせて、転倒前に危険度を出す試作（ローカル LLM）を開発<br>Fall detection from UWB radar signals |
 | 🔧 取り組み中 | **ABC2027 TrackID3x3**：3x3 バスケの動画から、選手ごとの位置・チーム・背番号を推定<br>Player tracking and jersey identification in 3x3 basketball |
-| 🔧 取り組み中 | **ViEW：CG によるボウフラ検出用の合成データセット**（Blender、1,000 枚・10,000 匹）<br>Synthetic larvae dataset with Blender |
+| ✅ コード公開 | **ViEW：CG によるボウフラ検出用の合成データセット**（Blender、1,000 枚・10,000 匹）。生成コードは [cg-larva-generator](https://github.com/hamadareo/cg-larva-generator)<br>Synthetic larvae dataset with Blender (code released) |
 | 🔧 取り組み中 | **ローカル VLM による PFB 生成**（SLUD 第108回で発表、研究は継続）。アプリは [NiceMill](https://github.com/hamadareo/NiceMill) として公開<br>Positive feedback generation with local VLMs |
 
 🔒 取り組み中の研究・コンペのリポジトリは、進行中のため非公開です。 / Repositories for ongoing work are private for now.
@@ -134,6 +137,30 @@ An app that turns group-activity or match videos into short positive feedback fo
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[leak-guard](https://github.com/hamadareo/leak-guard)**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![macOS / Linux](https://img.shields.io/badge/macOS_%2F_Linux-555555?style=flat-square)
+![Local LLM](https://img.shields.io/badge/Local_LLM-6E56CF?style=flat-square)
+
+AI エージェントがテスト・評価用のデータを、最後の1回の処理より前に見ることを防ぐ「見張り番」と「金庫」（MIT ライセンス）  
+A guard and vault that stop AI agents from looking at test data before the one final run (MIT license)
+
+</td>
+<td width="50%" valign="top">
+
+**[cg-larva-generator](https://github.com/hamadareo/cg-larva-generator)**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
+
+浅い水の中のハマダラカ幼虫を上から撮ったような CG 画像を、枠とマスクのラベルつきで自動生成する Blender のパイプライン  
+A Blender pipeline that renders top-down images of Anopheles larvae with automatic box and mask labels
+
+</td>
+</tr>
 </table>
 
 #### ロボット・ドローン / Robots & Drones
@@ -175,7 +202,17 @@ Autonomous line-following flight for the DJI Tello, with course learning and a w
 StackChan robots for elementary-school lessons: USB-only (no Internet), with six games the teacher controls from an admin app
 
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+
+**[dslc8-ai-boss](https://github.com/hamadareo/dslc8-ai-boss)**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MuJoCo](https://img.shields.io/badge/MuJoCo-555555?style=flat-square)
+![LLM](https://img.shields.io/badge/LLM-6E56CF?style=flat-square)
+
+DSLC8 の練習用に、LLM が「部長」役を演じ、ロボット店長との対話を自動で繰り返して記録・計測する道具  
+A DSLC8 practice partner: an LLM plays the area manager against the robot store manager, then records and measures each match
+
+</td>
 </tr>
 </table>
 
