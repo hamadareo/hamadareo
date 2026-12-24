@@ -17,7 +17,7 @@
 | 2026 | **ローカルVLMを用いた協働インタラクション動画からのポジティブ・フィードバック生成**<br>Positive Feedback Generation from Collaborative Interaction Videos Using Local VLMs<br>🧑‍🎓 筆頭 ・ アプリ: [NiceMill](https://github.com/hamadareo/NiceMill) | SLUD 第108回（ポスター No.37） |
 | 2026 | **LLM を用いた空間移動を伴う説得対話型ヒューマノイドロボット店長の開発**<br>LLM-Based Humanoid Robot Store Manager for Persuasive Dialogue Involving Spatial Navigation<br>🤝 共同筆頭（DSLC8 ShonanGreenApple） | SLUD 第108回 |
 | 2026 | **3D プリンタ製疑似蚊幼虫を用いた YOLO 物体検出モデルの構築**<br>YOLO Detection Model Trained with 3D-Printed Pseudo Mosquito Larvae<br>🧑‍🎓 筆頭 | ViEW2026 |
-| 2026 | **LSM に向けた UAV マルチスペクトル画像による微小・浅水域の検出可能条件に関する検討**<br>Detectable Conditions for Small, Shallow Water Bodies in UAV Multispectral Imagery<br>🤝 共同筆頭 | ViEW2026 |
+| 2026 | **LSM に向けた UAV マルチスペクトル画像による微小・浅水域の検出可能条件に関する検討**<br>Detectable Conditions for Small, Shallow Water Bodies in UAV Multispectral Imagery | ViEW2026 |
 | 準備中 | **UAV 画像の微小物体検出に向けた合成データセット**<br>A synthetic dataset for tiny object detection in UAV imagery | 投稿準備中 |
 | 準備中 | **UWB レーダーによる転倒検出**<br>Fall detection with UWB radar<br>🤝 共同筆頭 | 投稿準備中 |
 
