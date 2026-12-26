@@ -214,6 +214,19 @@ A DSLC8 practice partner: an LLM plays the area manager against the robot store 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[space-drone-courses](https://github.com/hamadareo/space-drone-courses)**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-555555?style=flat-square&logo=json&logoColor=white)
+
+無重力で飛ぶ機体のための自作練習コース300個（非公式、MIT ライセンス）。[ブラウザで3Dで見る](https://kibo-flight-viewer.pages.dev)  
+300 homemade practice courses for drones flying in zero gravity (unofficial, MIT license), with a 3D viewer in the browser
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 #### 映像・音 / Visual & Audio
